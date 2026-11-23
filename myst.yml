@@ -1,0 +1,58 @@
+version: 1
+
+# Converted from Zenodo record 15390932 (https://zenodo.org/records/15390932).
+project:
+  id: isp-zangila-2025-v1-rate-of-change
+  title: "V1 Neurons Track the Rate-of-Change of Behavioral Variables"
+  doi: 10.5281/zenodo.15390932
+  date: 2025-05-12
+  authors:
+  - name:
+      given: "Sofia"
+      family: "Zangila"
+    affiliations:
+    - "Aix-Marseille Université"
+    # roles: from the CRediT sheet
+  - name:
+      given: "Mathilde"
+      family: "Martin"
+    affiliations:
+    - "École Normale Supérieure - PSL"
+    # roles: from the CRediT sheet
+  - name:
+      given: "Dimitris"
+      family: "Dimitriou"
+    affiliations:
+    - "University of Cyprus"
+    # roles: from the CRediT sheet
+  - name:
+      given: "Basak"
+      family: "Akbas"
+    affiliations:
+    - "Middle East Technical University"
+    # roles: from the CRediT sheet
+  - name:
+      given: "Jason"
+      family: "Manley"
+    affiliations:
+    - "Neuromatch Academy"
+    # roles: from the CRediT sheet
+  keywords:
+  - "Neuronal Population Dynamics"
+  - "Behavioral State Variables"
+  - "Rate-of-Change Variables"
+  github: https://github.com/impact-scholars/zangila-2025-v1-rate-of-change
+  bibliography:
+  - bib.bib
+  toc:
+  - file: index.md
+  downloads:
+  - title: Seminar Presentation
+    url: https://youtu.be/yT5KBakPnac?feature=shared
+  - file: "ISP2025-G-Stringers-Codes.zip"
+    title: Code
+  options:
+    youtube: https://youtu.be/yT5KBakPnac?feature=shared
+    oaktree-sapling:
+      version: v0.4.0-dev.12
+      edition: isp-micropublication-2024

@@ -1,46 +1,40 @@
 version: 1
 
-# Converted from Zenodo record 15390932 (https://zenodo.org/records/15390932).
+# Converted from Zenodo record 15390932 (https://zenodo.org/records/15390932): manuscript PDF,
+# figure SVG, contributors sheet and code.
 project:
   id: isp-zangila-2025-v1-rate-of-change
-  title: "V1 Neurons Track the Rate-of-Change of Behavioral Variables"
+  title: V1 neurons track the rate-of-change of behavioral variables
   doi: 10.5281/zenodo.15390932
   date: 2025-05-12
   authors:
-  - name:
-      given: "Sofia"
-      family: "Zangila"
+  - name: Sofia Zangila
+    email: sofia.zangila@inserm.fr
+    corresponding: true
     affiliations:
-    - "Aix-Marseille Université"
-    # roles: from the CRediT sheet
-  - name:
-      given: "Mathilde"
-      family: "Martin"
+    - Aix-Marseille University, AMU, France
+    roles: [Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Software, Validation, Visualization, Writing - original draft, Writing - review & editing]
+  - name: Mathilde Martin
     affiliations:
-    - "École Normale Supérieure - PSL"
-    # roles: from the CRediT sheet
-  - name:
-      given: "Dimitris"
-      family: "Dimitriou"
+    - Ecole Normale supérieure, Paris-PSL, France
+    roles: [Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Software, Validation, Visualization, Writing - original draft, Writing - review & editing]
+  - name: Dimitris Dimitriou
     affiliations:
-    - "University of Cyprus"
-    # roles: from the CRediT sheet
-  - name:
-      given: "Basak"
-      family: "Akbas"
+    - University of Cyprus, Cyprus
+    roles: [Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Software, Validation, Visualization, Writing - review & editing]
+  - name: Başak Akbaş
     affiliations:
-    - "Middle East Technical University"
-    # roles: from the CRediT sheet
-  - name:
-      given: "Jason"
-      family: "Manley"
+    - Middle East Technical University, Ankara, Turkey
+    roles: [Conceptualization, Data curation, Formal analysis, Writing - review & editing]
+  - name: Jason Manley
     affiliations:
-    - "Neuromatch Academy"
-    # roles: from the CRediT sheet
+    - Neuromatch Academy, Neuromatch, Inc
+    roles: [Conceptualization, Methodology, Project administration, Supervision, Writing - review & editing]
   keywords:
-  - "Neuronal Population Dynamics"
-  - "Behavioral State Variables"
-  - "Rate-of-Change Variables"
+  - primary visual cortex
+  - neuronal population dynamics
+  - behavioral state variables
+  - rate-of-change variables
   github: https://github.com/impact-scholars/zangila-2025-v1-rate-of-change
   bibliography:
   - bib.bib
@@ -48,11 +42,11 @@ project:
   - file: index.md
   downloads:
   - title: Seminar Presentation
-    url: https://youtu.be/yT5KBakPnac?feature=shared
-  - file: "ISP2025-G-Stringers-Codes.zip"
+    url: https://www.youtube.com/watch?v=yT5KBakPnac
+  - file: ISP2025-G-Stringers-Codes.zip
     title: Code
   options:
-    youtube: https://youtu.be/yT5KBakPnac?feature=shared
+    youtube: https://www.youtube.com/watch?v=yT5KBakPnac
     oaktree-sapling:
       version: v0.4.0-dev.12
       edition: isp-micropublication-2024

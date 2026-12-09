@@ -6,6 +6,10 @@ acknowledgements: |
   We would like to thank NeuroMatch Academy and the Impact Scholars Program for the support, as well as all former team members of G-Stringers, Khushi Jain, Maja Neubauer, Akanksha Pendharkar, Silvia Szeier and our NMA TAs Helcio Felipe and Morteza Mooziri for their suggestions and support!
 ---
 
+:::{important} Reconstructed paper
+This is a reconstruction of a paper originally published on Zenodo. It was converted to this platform without the authors' direct input, and its layout differs from the original. The version of record is at <https://zenodo.org/records/15390932>.
+:::
+
 # Introduction
 
 Adaptive behavior requires sensory cortical networks to act as precise detectors, continuously monitoring and adapting their activity to internal and external information. Physiological recordings from sensory cortical networks across species have demonstrated that the underlying networks encode both self-motion and external sensory variables even in early sensory regions. For instance, middle temporal area (MT) in monkeys and mouse primary visual cortex (V1) activity in mice are modulated by behavioral state, with neuronal populations encoding running speed [@traschutz2015; @avitan2021; @stringer2019; @stringer2021]. Beyond locomotion, recent work has shown that the rate-of-change of arousal-related variables, like pupil dilation, can actively modulate sensory processing in mouse V1 according to behavioral demands [@franke2022]. In order to expand on those priors across variables and contexts, we sought to understand how rate-of-change of self-motion and external stimulus-related variables could be represented in sensory networks, using large-scale neuronal population dynamics from mouse V1 in spontaneous or evoked conditions. Our findings indicate a mixed encoding regime, where neural activity captures both absolute behavioral states and their relative change.

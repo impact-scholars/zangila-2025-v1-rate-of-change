@@ -1,33 +1,51 @@
 version: 1
 
-# Your paper's metadata. Fill in the form below; do not add `extends:`.
-# https://scholar.nexus/oaktree-sapling/start/paper
+# Converted from Zenodo record 15390932 (https://zenodo.org/records/15390932): manuscript PDF,
+# figure SVG, contributors sheet and code.
 project:
-  # An id unique in the journal.
-  # https://scholar.nexus/oaktree-sapling/reference/files#id-pattern
-  id: CHANGE-ME-template-placeholder
-  title: CHANGE-ME (your paper title)
+  id: isp-zangila-2025-v1-rate-of-change
+  title: V1 neurons track the rate-of-change of behavioral variables
+  doi: 10.5281/zenodo.15390932
+  date: 2025-05-12
+  authors:
+  - name: Sofia Zangila
+    email: sofia.zangila@inserm.fr
+    corresponding: true
+    affiliations:
+    - Aix-Marseille University, AMU, France
+    roles: [Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Software, Validation, Visualization, Writing - original draft, Writing - review & editing]
+  - name: Mathilde Martin
+    affiliations:
+    - Ecole Normale supérieure, Paris-PSL, France
+    roles: [Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Software, Validation, Visualization, Writing - original draft, Writing - review & editing]
+  - name: Dimitris Dimitriou
+    affiliations:
+    - University of Cyprus, Cyprus
+    roles: [Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Software, Validation, Visualization, Writing - review & editing]
+  - name: Başak Akbaş
+    affiliations:
+    - Middle East Technical University, Ankara, Turkey
+    roles: [Conceptualization, Data curation, Formal analysis, Writing - review & editing]
+  - name: Jason Manley
+    affiliations:
+    - Neuromatch Academy, Neuromatch, Inc
+    roles: [Conceptualization, Methodology, Project administration, Supervision, Writing - review & editing]
+  keywords:
+  - primary visual cortex
+  - neuronal population dynamics
+  - behavioral state variables
+  - rate-of-change variables
   github: https://github.com/impact-scholars/zangila-2025-v1-rate-of-change
-  # Author fields: https://mystmd.org/guide/frontmatter#frontmatter-authors
-  # authors:
-  #   - name:
-  #       given: Ada
-  #       family: Lovelace
-  #     orcid: 0000-0000-0000-0000
-  #     affiliations:
-  #       - Your Institution
-  #     email: you@example.org
-  #     corresponding: true
-  #     roles:
-  #       - conceptualization
-  #       - writing - original draft
-  # keywords:
-  #   - keyword one
-  #   - keyword two
-  # thumbnails/thumbnail.png is the picture on the journal's paper list; replace the grey one.
   bibliography:
-    - bib.bib
+  - bib.bib
+  toc:
+  - file: index.md
+  downloads:
+  - title: Seminar Presentation
+    url: https://www.youtube.com/watch?v=yT5KBakPnac
+  - file: ISP2025-G-Stringers-Codes.zip
+    title: Code
   options:
-    # Written by `oak bootstrap`: the edition this paper belongs to.
+    youtube: https://www.youtube.com/watch?v=yT5KBakPnac
     oaktree-sapling:
       edition: isp-micropublication-2024
